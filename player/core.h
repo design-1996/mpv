@@ -347,6 +347,7 @@ typedef struct MPContext {
     int display_sync_drift_dir;
     // Timing error (in seconds) due to rounding on vsync boundaries
     double display_sync_error;
+    double display_sync_speed;  // playback speed the error was accumulated at
     // Number of mistimed frames.
     int mistimed_frames_total;
     bool hrseek_active;     // skip all data until hrseek_pts
